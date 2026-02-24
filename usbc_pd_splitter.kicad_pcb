@@ -651,7 +651,7 @@
 			(uuid "818cfdb5-a2ee-4a1f-88dd-05ecbb9fed58")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1211,7 +1211,7 @@
 			(uuid "dde350bd-52b5-4545-9623-a28cfd29b41a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1771,7 +1771,7 @@
 			(uuid "6e41deff-be50-459c-a091-6368e20b1889")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2000,6 +2000,17 @@
 		(layer "F.SilkS")
 		(uuid "3f4a27ee-43d1-4d71-a679-720440529d85")
 	)
+	(gr_rect
+		(start 77.25 52.81)
+		(end 82.25 57.81)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "b97f4362-1b84-4a9d-8efc-e276ab544036")
+	)
 	(gr_poly
 		(pts
 			(xy 76.5 74.75) (xy 98.75 74.75) (xy 98.75 64.25) (xy 84.5 50) (xy 76.5 50)
@@ -2011,6 +2022,70 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "b1854aa3-c3aa-4e8e-b776-31302a77b6d7")
+	)
+	(gr_text "MAX.: 20V @ 5A"
+		(at 90.25 57.75 315)
+		(layer "B.SilkS")
+		(uuid "022b11a0-349d-474d-b8e5-dcd0d75d1d97")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "USBC PD\nPOWER IN\n<-----"
+		(at 81 55.5 0)
+		(layer "B.SilkS")
+		(uuid "1a1e46e0-f6dc-4be3-a194-fa95fb385c7b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.25)
+				(bold yes)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "USB 2.0\nDATA IN\n<-----\n"
+		(at 81 69.75 0)
+		(layer "B.SilkS")
+		(uuid "69447f1e-8f0f-40a4-bb98-fbd054d8ee52")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.25)
+				(bold yes)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "COMBINED\nOUT\n<-----\n"
+		(at 94.5 69.75 0)
+		(layer "B.SilkS")
+		(uuid "81defcea-556f-4903-9a8d-304e6929052e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.25)
+				(bold yes)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "@h3wastooshort\n/usb_pd_splitter"
+		(at 82 62.5 0)
+		(layer "B.SilkS")
+		(uuid "d47ec011-4d1c-4472-82cd-831a47959aef")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.125)
+			)
+			(justify mirror)
+		)
 	)
 	(via
 		(at 86.75 72.5)
